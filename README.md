@@ -35,7 +35,7 @@ ADSENSE_ENABLED=true
 ADSENSE_CLIENT=ca-pub-5594378889255861
 ```
 
-Until a planned migration, article canonicals point at `https://toolnests.in/blog/{slug}` and robots stay `noindex, follow`. Set `BLOG_INDEXING=true` only after the subdomain is the public destination.
+`robots.txt` allows Google to crawl the site. Until a planned migration, pages stay `noindex, follow` and article canonicals point at `https://toolnests.in/blog/{slug}`. Set `BLOG_INDEXING=true` only after the subdomain should be indexed as the public destination.
 
 ## Hostinger
 

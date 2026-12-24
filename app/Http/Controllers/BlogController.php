@@ -240,12 +240,9 @@ class BlogController extends Controller
 
     public function robots(): Response
     {
-        $indexing = (bool) config('toolnests.indexing');
         $lines = [
             'User-agent: *',
-            'Allow: /ads.txt',
-            'Allow: /google78638dbef13b59ff.html',
-            $indexing ? 'Allow: /' : 'Disallow: /',
+            'Allow: /',
             'Sitemap: '.url('/sitemap.xml'),
         ];
 

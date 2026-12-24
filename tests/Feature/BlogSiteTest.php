@@ -82,6 +82,14 @@ class BlogSiteTest extends TestCase
         });
     }
 
+    public function test_robots_allows_google_to_crawl(): void
+    {
+        $this->get('/robots.txt')
+            ->assertOk()
+            ->assertSee("Allow: /\n", false)
+            ->assertDontSee('Disallow: /', false);
+    }
+
     public function test_home_renders_api_stories(): void
     {
         $this->get('/')
