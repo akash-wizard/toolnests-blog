@@ -1,0 +1,12 @@
+Options -Indexes
+
+RewriteEngine On
+
+# Protect Laravel and Git files
+RewriteRule ^(?:\.env|\.git(?:/|$)|artisan|composer\.(?:json|lock)|package\.json|phpunit\.xml|vite\.config\.js)$ - [F,L,NC]
+
+# Do not rewrite requests that already target public/
+RewriteRule ^public(?:/|$) - [L]
+
+# Send all other requests to Laravel's public directory
+RewriteRule ^(.*)$ public/$1 [L]
