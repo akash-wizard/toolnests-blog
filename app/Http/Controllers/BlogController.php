@@ -244,6 +244,7 @@ class BlogController extends Controller
         $lines = [
             'User-agent: *',
             'Allow: /ads.txt',
+            'Allow: /google78638dbef13b59ff.html',
             $indexing ? 'Allow: /' : 'Disallow: /',
             'Sitemap: '.url('/sitemap.xml'),
         ];

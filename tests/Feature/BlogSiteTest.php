@@ -138,6 +138,10 @@ class BlogSiteTest extends TestCase
         $this->get('/ads.txt')
             ->assertOk()
             ->assertSee('pub-5594378889255861', false);
+
+        $this->get('/google78638dbef13b59ff.html')
+            ->assertOk()
+            ->assertSee('google-site-verification: google78638dbef13b59ff.html', false);
     }
 
     public function test_newsletter_subscription_is_stored_locally(): void

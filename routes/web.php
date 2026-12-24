@@ -21,6 +21,11 @@ Route::get('/ads.txt', function () {
         'Content-Type' => 'text/plain; charset=UTF-8',
     ]);
 })->name('ads');
+Route::get('/google78638dbef13b59ff.html', function () {
+    return response("google-site-verification: google78638dbef13b59ff.html\n", 200, [
+        'Content-Type' => 'text/html; charset=UTF-8',
+    ]);
+})->name('google-site-verification');
 Route::post('/newsletter', [NewsletterController::class, 'store'])->name('newsletter');
 Route::get('/{slug}', [BlogController::class, 'article'])
     ->where('slug', '[A-Za-z0-9\-]+')
